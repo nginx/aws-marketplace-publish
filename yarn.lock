@@ -2615,7 +2615,7 @@ __metadata:
     "@typescript-eslint/parser": "npm:^8.35.1"
     "@vercel/ncc": "npm:^0.38.3"
     eslint: "npm:^9.30.0"
-    eslint-config-prettier: "npm:^10.1.5"
+    eslint-config-prettier: "npm:^10.3.0"
     eslint-plugin-jest: "npm:^29.0.1"
     eslint-plugin-prettier: "npm:^5.5.1"
     jest: "npm:^30.0.3"
@@ -3096,14 +3096,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:^10.1.5":
-  version: 10.1.5
-  resolution: "eslint-config-prettier@npm:10.1.5"
+"eslint-config-prettier@npm:^10.3.0":
+  version: 10.3.0
+  resolution: "eslint-config-prettier@npm:10.3.0"
   peerDependencies:
     eslint: ">=7.0.0"
   bin:
     eslint-config-prettier: bin/cli.js
-  checksum: 10c0/5486255428e4577e8064b40f27db299faf7312b8e43d7b4bc913a6426e6c0f5950cd519cad81ae24e9aecb4002c502bc665c02e3b52efde57af2debcf27dd6e0
+  checksum: 10c0/383522b401686fec0246e7b63e3b218fe38c5a90ce0aeab6fc9de0088e810d78f99a68099826f87e931c0651f90f79e33cbafba45f949a855fefad7b571f6e8a
   languageName: node
   linkType: hard
 
