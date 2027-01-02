@@ -2616,7 +2616,7 @@ __metadata:
     "@vercel/ncc": "npm:^0.38.3"
     eslint: "npm:^9.30.0"
     eslint-config-prettier: "npm:^10.1.5"
-    eslint-plugin-jest: "npm:^29.0.1"
+    eslint-plugin-jest: "npm:^29.19.2"
     eslint-plugin-prettier: "npm:^5.5.1"
     jest: "npm:^30.0.3"
     js-yaml: "npm:^4.1.0"
@@ -3107,21 +3107,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-plugin-jest@npm:^29.0.1":
-  version: 29.0.1
-  resolution: "eslint-plugin-jest@npm:29.0.1"
+"eslint-plugin-jest@npm:^29.19.2":
+  version: 29.19.2
+  resolution: "eslint-plugin-jest@npm:29.19.2"
   dependencies:
     "@typescript-eslint/utils": "npm:^8.0.0"
   peerDependencies:
     "@typescript-eslint/eslint-plugin": ^8.0.0
-    eslint: ^8.57.0 || ^9.0.0
+    eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
     jest: "*"
+    typescript: ">=4.8.4 <8.0.0"
   peerDependenciesMeta:
     "@typescript-eslint/eslint-plugin":
       optional: true
     jest:
       optional: true
-  checksum: 10c0/20edc166503a50c10b45f733797d530a5107c91efa25410ef405780d12222a796b5b41ed8f6d2b939632a1af273af6cc5732233463d1f36dbe7680bbb86c4eec
+    typescript:
+      optional: true
+  checksum: 10c0/dfe5b648f3f53c842b3139b5fdbeccad9a45a574f1b6441e26a8ef5a0a7571d67f59202ca6ef419fcc48e425ff00edbe381ff475bee3caf86feac0f30eaf851e
   languageName: node
   linkType: hard
 
